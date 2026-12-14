@@ -1,0 +1,6 @@
+# Sprint-Layout backups
+*.bak
+
+# Editors
+.vscode/
+.idea/

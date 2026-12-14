@@ -1,0 +1,318 @@
+<svg viewBox="0 0 1700 1250" xmlns="http://www.w3.org/2000/svg" role="img">
+<title>Часы на ИВЛ2-7/5: схема электрическая принципиальная</title>
+<defs><style>
+.wire { stroke:#000; stroke-width:1.2; fill:none; }
+.comp { fill:#fff; stroke:#000; stroke-width:1.3; }
+.txt { font-family:"Times New Roman",serif; fill:#000; font-size:13px; }
+.title { font-family:"Times New Roman",serif; fill:#000; font-size:17px; font-weight:700; }
+.txt-sm { font-family:"Times New Roman",serif; fill:#000; font-size:11px; }
+.desig { font-family:"Times New Roman",serif; fill:#000; font-size:13px; font-style:italic; font-weight:600; }
+.dot { fill:#000; }
+</style></defs>
+<rect x="0" y="0" width="1700" height="1250" fill="#fff"/>
+<rect x="8" y="8" width="1684" height="1234" fill="none" stroke="#000" stroke-width="2"/>
+<text x="850" y="34" text-anchor="middle" class="title">Часы электронные на индикаторе ИВЛ2-7/5. Схема электрическая принципиальная</text>
+<line x1="60" y1="90" x2="1000" y2="90" class="wire"/>
+<text x="65" y="82" text-anchor="start" class="txt">+12 В (внешний блок питания)</text>
+<text x="1008" y="94" text-anchor="start" class="txt-sm">→ VIN Arduino Nano (A1)</text>
+<line x1="60" y1="320" x2="1130" y2="320" class="wire"/>
+<text x="1140" y="324" text-anchor="start" class="txt">Общий провод (GND)</text>
+<text x="110" y="118" text-anchor="start" class="desig">A4  DC-DC понижающий MP2307 (накал)</text>
+<rect x="110" y="125" width="160" height="90" class="comp"/>
+<text x="116" y="154" text-anchor="start" class="txt-sm">IN+</text>
+<text x="116" y="194" text-anchor="start" class="txt-sm">IN−</text>
+<text x="264" y="154" text-anchor="end" class="txt-sm">OUT+</text>
+<text x="264" y="194" text-anchor="end" class="txt-sm">OUT−</text>
+<polyline points="110,150 85,150 85,90" class="wire"/>
+<circle cx="85" cy="90" r="3" class="dot"/>
+<polyline points="110,190 100,190 100,320" class="wire"/>
+<circle cx="100" cy="320" r="3" class="dot"/>
+<line x1="270" y1="150" x2="330" y2="150" class="wire"/>
+<circle cx="330" cy="150" r="3" class="dot"/>
+<text x="336" y="154" text-anchor="start" class="txt-sm">OUT+ (+2,4 В) → HL1, вывод 1</text>
+<polyline points="270,190 290,190 290,320" class="wire"/>
+<circle cx="290" cy="320" r="3" class="dot"/>
+<text x="296" y="224" text-anchor="start" class="txt-sm">OUT− → GND;  HL1, вывод 16 → GND</text>
+<text x="116" y="234" text-anchor="start" class="txt-sm">Подстроить на 2,4 В</text>
+<text x="116" y="248" text-anchor="start" class="txt-sm">при отключённой лампе</text>
+<text x="520" y="118" text-anchor="start" class="desig">A3  DC-DC повышающий 12 → 27 В</text>
+<rect x="520" y="125" width="180" height="90" class="comp"/>
+<text x="526" y="154" text-anchor="start" class="txt-sm">IN+</text>
+<text x="526" y="194" text-anchor="start" class="txt-sm">IN−</text>
+<text x="694" y="154" text-anchor="end" class="txt-sm">OUT+</text>
+<text x="694" y="194" text-anchor="end" class="txt-sm">OUT−</text>
+<polyline points="520,150 495,150 495,90" class="wire"/>
+<circle cx="495" cy="90" r="3" class="dot"/>
+<polyline points="520,190 505,190 505,320" class="wire"/>
+<circle cx="505" cy="320" r="3" class="dot"/>
+<polyline points="700,150 740,150 740,360" class="wire"/>
+<circle cx="740" cy="360" r="3" class="dot"/>
+<polyline points="700,190 720,190 720,320" class="wire"/>
+<circle cx="720" cy="320" r="3" class="dot"/>
+<text x="526" y="232" text-anchor="start" class="txt-sm">Паспорт: номинал 24 В, максимум 50 В</text>
+<line x1="500" y1="360" x2="1115" y2="360" class="wire"/>
+<text x="505" y="352" text-anchor="start" class="txt">Шина +27 В (аноды)</text>
+<line x1="500" y1="800" x2="1115" y2="800" class="wire"/>
+<text x="505" y="792" text-anchor="start" class="txt">Шина +27 В (сетки)</text>
+<line x1="1115" y1="360" x2="1115" y2="800" class="wire"/>
+<circle cx="1115" cy="360" r="3" class="dot"/>
+<circle cx="1115" cy="800" r="3" class="dot"/>
+<text x="140" y="404" text-anchor="start" class="desig">DD1  ULN2803A (сегменты)</text>
+<rect x="140" y="415" width="160" height="315" class="comp"/>
+<line x1="85" y1="440" x2="140" y2="440" class="wire"/>
+<circle cx="85" cy="440" r="3" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="88" y="436" text-anchor="start" class="txt-sm">D13</text>
+<text x="137" y="437" text-anchor="end" class="txt-sm">1</text>
+<text x="146" y="444" text-anchor="start" class="txt-sm">IN1</text>
+<text x="294" y="444" text-anchor="end" class="txt-sm">OUT1</text>
+<text x="304" y="437" text-anchor="start" class="txt-sm">18</text>
+<text x="320" y="436" text-anchor="start" class="txt-sm">→ HL1:14 (A)</text>
+<line x1="300" y1="440" x2="530" y2="440" class="wire"/>
+<circle cx="530" cy="440" r="3" class="dot"/>
+<line x1="530" y1="360" x2="530" y2="386" class="wire"/>
+<rect x="523" y="386" width="14" height="28" class="comp"/>
+<line x1="530" y1="414" x2="530" y2="440" class="wire"/>
+<text x="540" y="404" text-anchor="start" class="desig">R1</text>
+<line x1="85" y1="470" x2="140" y2="470" class="wire"/>
+<circle cx="85" cy="470" r="3" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="88" y="466" text-anchor="start" class="txt-sm">D12</text>
+<text x="137" y="467" text-anchor="end" class="txt-sm">2</text>
+<text x="146" y="474" text-anchor="start" class="txt-sm">IN2</text>
+<text x="294" y="474" text-anchor="end" class="txt-sm">OUT2</text>
+<text x="304" y="467" text-anchor="start" class="txt-sm">17</text>
+<text x="320" y="466" text-anchor="start" class="txt-sm">→ HL1:12 (B)</text>
+<line x1="300" y1="470" x2="585" y2="470" class="wire"/>
+<circle cx="585" cy="470" r="3" class="dot"/>
+<line x1="585" y1="360" x2="585" y2="386" class="wire"/>
+<rect x="578" y="386" width="14" height="28" class="comp"/>
+<line x1="585" y1="414" x2="585" y2="470" class="wire"/>
+<text x="595" y="404" text-anchor="start" class="desig">R2</text>
+<line x1="85" y1="500" x2="140" y2="500" class="wire"/>
+<circle cx="85" cy="500" r="3" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="88" y="496" text-anchor="start" class="txt-sm">D11</text>
+<text x="137" y="497" text-anchor="end" class="txt-sm">3</text>
+<text x="146" y="504" text-anchor="start" class="txt-sm">IN3</text>
+<text x="294" y="504" text-anchor="end" class="txt-sm">OUT3</text>
+<text x="304" y="497" text-anchor="start" class="txt-sm">16</text>
+<text x="320" y="496" text-anchor="start" class="txt-sm">→ HL1:7 (C)</text>
+<line x1="300" y1="500" x2="640" y2="500" class="wire"/>
+<circle cx="640" cy="500" r="3" class="dot"/>
+<line x1="640" y1="360" x2="640" y2="386" class="wire"/>
+<rect x="633" y="386" width="14" height="28" class="comp"/>
+<line x1="640" y1="414" x2="640" y2="500" class="wire"/>
+<text x="650" y="404" text-anchor="start" class="desig">R3</text>
+<line x1="85" y1="530" x2="140" y2="530" class="wire"/>
+<circle cx="85" cy="530" r="3" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="88" y="526" text-anchor="start" class="txt-sm">D10</text>
+<text x="137" y="527" text-anchor="end" class="txt-sm">4</text>
+<text x="146" y="534" text-anchor="start" class="txt-sm">IN4</text>
+<text x="294" y="534" text-anchor="end" class="txt-sm">OUT4</text>
+<text x="304" y="527" text-anchor="start" class="txt-sm">15</text>
+<text x="320" y="526" text-anchor="start" class="txt-sm">→ HL1:10 (D)</text>
+<line x1="300" y1="530" x2="695" y2="530" class="wire"/>
+<circle cx="695" cy="530" r="3" class="dot"/>
+<line x1="695" y1="360" x2="695" y2="386" class="wire"/>
+<rect x="688" y="386" width="14" height="28" class="comp"/>
+<line x1="695" y1="414" x2="695" y2="530" class="wire"/>
+<text x="705" y="404" text-anchor="start" class="desig">R4</text>
+<line x1="85" y1="560" x2="140" y2="560" class="wire"/>
+<circle cx="85" cy="560" r="3" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="88" y="556" text-anchor="start" class="txt-sm">D9</text>
+<text x="137" y="557" text-anchor="end" class="txt-sm">5</text>
+<text x="146" y="564" text-anchor="start" class="txt-sm">IN5</text>
+<text x="294" y="564" text-anchor="end" class="txt-sm">OUT5</text>
+<text x="304" y="557" text-anchor="start" class="txt-sm">14</text>
+<text x="320" y="556" text-anchor="start" class="txt-sm">→ HL1:5 (E)</text>
+<line x1="300" y1="560" x2="750" y2="560" class="wire"/>
+<circle cx="750" cy="560" r="3" class="dot"/>
+<line x1="750" y1="360" x2="750" y2="386" class="wire"/>
+<rect x="743" y="386" width="14" height="28" class="comp"/>
+<line x1="750" y1="414" x2="750" y2="560" class="wire"/>
+<text x="760" y="404" text-anchor="start" class="desig">R5</text>
+<line x1="85" y1="590" x2="140" y2="590" class="wire"/>
+<circle cx="85" cy="590" r="3" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="88" y="586" text-anchor="start" class="txt-sm">D8</text>
+<text x="137" y="587" text-anchor="end" class="txt-sm">6</text>
+<text x="146" y="594" text-anchor="start" class="txt-sm">IN6</text>
+<text x="294" y="594" text-anchor="end" class="txt-sm">OUT6</text>
+<text x="304" y="587" text-anchor="start" class="txt-sm">13</text>
+<text x="320" y="586" text-anchor="start" class="txt-sm">→ HL1:13 (F)</text>
+<line x1="300" y1="590" x2="805" y2="590" class="wire"/>
+<circle cx="805" cy="590" r="3" class="dot"/>
+<line x1="805" y1="360" x2="805" y2="386" class="wire"/>
+<rect x="798" y="386" width="14" height="28" class="comp"/>
+<line x1="805" y1="414" x2="805" y2="590" class="wire"/>
+<text x="815" y="404" text-anchor="start" class="desig">R6</text>
+<line x1="85" y1="620" x2="140" y2="620" class="wire"/>
+<circle cx="85" cy="620" r="3" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="88" y="616" text-anchor="start" class="txt-sm">D7</text>
+<text x="137" y="617" text-anchor="end" class="txt-sm">7</text>
+<text x="146" y="624" text-anchor="start" class="txt-sm">IN7</text>
+<text x="294" y="624" text-anchor="end" class="txt-sm">OUT7</text>
+<text x="304" y="617" text-anchor="start" class="txt-sm">12</text>
+<text x="320" y="616" text-anchor="start" class="txt-sm">→ HL1:4 (G)</text>
+<line x1="300" y1="620" x2="860" y2="620" class="wire"/>
+<circle cx="860" cy="620" r="3" class="dot"/>
+<line x1="860" y1="360" x2="860" y2="386" class="wire"/>
+<rect x="853" y="386" width="14" height="28" class="comp"/>
+<line x1="860" y1="414" x2="860" y2="620" class="wire"/>
+<text x="870" y="404" text-anchor="start" class="desig">R7</text>
+<line x1="85" y1="650" x2="140" y2="650" class="wire"/>
+<circle cx="85" cy="650" r="3" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="88" y="646" text-anchor="start" class="txt-sm">D6</text>
+<text x="137" y="647" text-anchor="end" class="txt-sm">8</text>
+<text x="146" y="654" text-anchor="start" class="txt-sm">IN8</text>
+<text x="294" y="654" text-anchor="end" class="txt-sm">OUT8</text>
+<text x="304" y="647" text-anchor="start" class="txt-sm">11</text>
+<text x="320" y="646" text-anchor="start" class="txt-sm">→ HL1:3, 9 (точки двоеточия)</text>
+<line x1="300" y1="650" x2="915" y2="650" class="wire"/>
+<circle cx="915" cy="650" r="3" class="dot"/>
+<line x1="915" y1="360" x2="915" y2="386" class="wire"/>
+<rect x="908" y="386" width="14" height="28" class="comp"/>
+<line x1="915" y1="414" x2="915" y2="650" class="wire"/>
+<text x="925" y="404" text-anchor="start" class="desig">R8</text>
+<line x1="140" y1="700" x2="60" y2="700" class="wire"/>
+<circle cx="60" cy="700" r="3" class="dot"/>
+<text x="137" y="697" text-anchor="end" class="txt-sm">9</text>
+<text x="146" y="704" text-anchor="start" class="txt-sm">GND</text>
+<line x1="300" y1="700" x2="980" y2="700" class="wire"/>
+<line x1="980" y1="700" x2="980" y2="360" class="wire"/>
+<circle cx="980" cy="360" r="3" class="dot"/>
+<text x="304" y="697" text-anchor="start" class="txt-sm">10</text>
+<text x="294" y="704" text-anchor="end" class="txt-sm">COM</text>
+<text x="140" y="854" text-anchor="start" class="desig">DD2  ULN2803A (сетки)</text>
+<rect x="140" y="865" width="160" height="315" class="comp"/>
+<line x1="85" y1="890" x2="140" y2="890" class="wire"/>
+<circle cx="85" cy="890" r="3" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="88" y="886" text-anchor="start" class="txt-sm">D2</text>
+<text x="137" y="887" text-anchor="end" class="txt-sm">1</text>
+<text x="146" y="894" text-anchor="start" class="txt-sm">IN1</text>
+<text x="294" y="894" text-anchor="end" class="txt-sm">OUT1</text>
+<text x="304" y="887" text-anchor="start" class="txt-sm">18</text>
+<text x="320" y="886" text-anchor="start" class="txt-sm">→ HL1:15 (разряд 1, крайний правый)</text>
+<line x1="300" y1="890" x2="530" y2="890" class="wire"/>
+<circle cx="530" cy="890" r="3" class="dot"/>
+<line x1="530" y1="800" x2="530" y2="826" class="wire"/>
+<rect x="523" y="826" width="14" height="28" class="comp"/>
+<line x1="530" y1="854" x2="530" y2="890" class="wire"/>
+<text x="540" y="844" text-anchor="start" class="desig">R9</text>
+<line x1="85" y1="920" x2="140" y2="920" class="wire"/>
+<circle cx="85" cy="920" r="3" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="88" y="916" text-anchor="start" class="txt-sm">A0</text>
+<text x="137" y="917" text-anchor="end" class="txt-sm">2</text>
+<text x="146" y="924" text-anchor="start" class="txt-sm">IN2</text>
+<text x="294" y="924" text-anchor="end" class="txt-sm">OUT2</text>
+<text x="304" y="917" text-anchor="start" class="txt-sm">17</text>
+<text x="320" y="916" text-anchor="start" class="txt-sm">→ HL1:11 (разряд 2)</text>
+<line x1="300" y1="920" x2="585" y2="920" class="wire"/>
+<circle cx="585" cy="920" r="3" class="dot"/>
+<line x1="585" y1="800" x2="585" y2="826" class="wire"/>
+<rect x="578" y="826" width="14" height="28" class="comp"/>
+<line x1="585" y1="854" x2="585" y2="920" class="wire"/>
+<text x="595" y="844" text-anchor="start" class="desig">R10</text>
+<line x1="85" y1="950" x2="140" y2="950" class="wire"/>
+<circle cx="85" cy="950" r="3" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="88" y="946" text-anchor="start" class="txt-sm">A1</text>
+<text x="137" y="947" text-anchor="end" class="txt-sm">3</text>
+<text x="146" y="954" text-anchor="start" class="txt-sm">IN3</text>
+<text x="294" y="954" text-anchor="end" class="txt-sm">OUT3</text>
+<text x="304" y="947" text-anchor="start" class="txt-sm">16</text>
+<text x="320" y="946" text-anchor="start" class="txt-sm">→ HL1:8 (разряд 3, двоеточие)</text>
+<line x1="300" y1="950" x2="640" y2="950" class="wire"/>
+<circle cx="640" cy="950" r="3" class="dot"/>
+<line x1="640" y1="800" x2="640" y2="826" class="wire"/>
+<rect x="633" y="826" width="14" height="28" class="comp"/>
+<line x1="640" y1="854" x2="640" y2="950" class="wire"/>
+<text x="650" y="844" text-anchor="start" class="desig">R11</text>
+<line x1="85" y1="980" x2="140" y2="980" class="wire"/>
+<circle cx="85" cy="980" r="3" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="88" y="976" text-anchor="start" class="txt-sm">A2</text>
+<text x="137" y="977" text-anchor="end" class="txt-sm">4</text>
+<text x="146" y="984" text-anchor="start" class="txt-sm">IN4</text>
+<text x="294" y="984" text-anchor="end" class="txt-sm">OUT4</text>
+<text x="304" y="977" text-anchor="start" class="txt-sm">15</text>
+<text x="320" y="976" text-anchor="start" class="txt-sm">→ HL1:6 (разряд 4)</text>
+<line x1="300" y1="980" x2="695" y2="980" class="wire"/>
+<circle cx="695" cy="980" r="3" class="dot"/>
+<line x1="695" y1="800" x2="695" y2="826" class="wire"/>
+<rect x="688" y="826" width="14" height="28" class="comp"/>
+<line x1="695" y1="854" x2="695" y2="980" class="wire"/>
+<text x="705" y="844" text-anchor="start" class="desig">R12</text>
+<line x1="85" y1="1010" x2="140" y2="1010" class="wire"/>
+<circle cx="85" cy="1010" r="3" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="88" y="1006" text-anchor="start" class="txt-sm">A3</text>
+<text x="137" y="1007" text-anchor="end" class="txt-sm">5</text>
+<text x="146" y="1014" text-anchor="start" class="txt-sm">IN5</text>
+<text x="294" y="1014" text-anchor="end" class="txt-sm">OUT5</text>
+<text x="304" y="1007" text-anchor="start" class="txt-sm">14</text>
+<text x="320" y="1006" text-anchor="start" class="txt-sm">→ HL1:2 (разряд 5, крайний левый)</text>
+<line x1="300" y1="1010" x2="750" y2="1010" class="wire"/>
+<circle cx="750" cy="1010" r="3" class="dot"/>
+<line x1="750" y1="800" x2="750" y2="826" class="wire"/>
+<rect x="743" y="826" width="14" height="28" class="comp"/>
+<line x1="750" y1="854" x2="750" y2="1010" class="wire"/>
+<text x="760" y="844" text-anchor="start" class="desig">R13</text>
+<text x="137" y="1037" text-anchor="end" class="txt-sm">6</text>
+<text x="146" y="1044" text-anchor="start" class="txt-sm">IN6</text>
+<text x="294" y="1044" text-anchor="end" class="txt-sm">OUT6</text>
+<text x="304" y="1037" text-anchor="start" class="txt-sm">13</text>
+<text x="320" y="1036" text-anchor="start" class="txt-sm">не используется</text>
+<text x="137" y="1067" text-anchor="end" class="txt-sm">7</text>
+<text x="146" y="1074" text-anchor="start" class="txt-sm">IN7</text>
+<text x="294" y="1074" text-anchor="end" class="txt-sm">OUT7</text>
+<text x="304" y="1067" text-anchor="start" class="txt-sm">12</text>
+<text x="320" y="1066" text-anchor="start" class="txt-sm">не используется</text>
+<text x="137" y="1097" text-anchor="end" class="txt-sm">8</text>
+<text x="146" y="1104" text-anchor="start" class="txt-sm">IN8</text>
+<text x="294" y="1104" text-anchor="end" class="txt-sm">OUT8</text>
+<text x="304" y="1097" text-anchor="start" class="txt-sm">11</text>
+<text x="320" y="1096" text-anchor="start" class="txt-sm">не используется</text>
+<line x1="140" y1="1150" x2="60" y2="1150" class="wire"/>
+<circle cx="60" cy="1150" r="3" class="dot"/>
+<text x="137" y="1147" text-anchor="end" class="txt-sm">9</text>
+<text x="146" y="1154" text-anchor="start" class="txt-sm">GND</text>
+<line x1="300" y1="1150" x2="1030" y2="1150" class="wire"/>
+<line x1="1030" y1="1150" x2="1030" y2="800" class="wire"/>
+<circle cx="1030" cy="800" r="3" class="dot"/>
+<text x="304" y="1147" text-anchor="start" class="txt-sm">10</text>
+<text x="294" y="1154" text-anchor="end" class="txt-sm">COM</text>
+<line x1="60" y1="320" x2="60" y2="1150" class="wire"/>
+<circle cx="60" cy="320" r="3" class="dot"/>
+<circle cx="60" cy="700" r="3" class="dot"/>
+<rect x="1170" y="360" width="490" height="330" class="comp"/>
+<text x="1178" y="354" text-anchor="start" class="desig">HL1  ИВЛ2-7/5</text>
+<text x="1182" y="386" text-anchor="start" class="txt-sm">1 — накал, +2,4 В (второй вывод пары: 23)</text>
+<text x="1182" y="408" text-anchor="start" class="txt-sm">16 — накал, GND (второй вывод пары: 17)</text>
+<text x="1182" y="430" text-anchor="start" class="txt-sm">Аноды: 14 — A, 12 — B, 7 — C, 10 — D,</text>
+<text x="1182" y="452" text-anchor="start" class="txt-sm">5 — E, 13 — F, 4 — G</text>
+<text x="1182" y="474" text-anchor="start" class="txt-sm">3 и 9 — точки двоеточия (на плате соединены)</text>
+<text x="1182" y="496" text-anchor="start" class="txt-sm">Сетки считаются справа налево:</text>
+<text x="1182" y="518" text-anchor="start" class="txt-sm">15 — разряд 1 (минуты, единицы)</text>
+<text x="1182" y="540" text-anchor="start" class="txt-sm">11 — разряд 2 (минуты, десятки)</text>
+<text x="1182" y="562" text-anchor="start" class="txt-sm">8 — разряд 3 (двоеточие, цифр нет)</text>
+<text x="1182" y="584" text-anchor="start" class="txt-sm">6 — разряд 4 (часы, единицы)</text>
+<text x="1182" y="606" text-anchor="start" class="txt-sm">2 — разряд 5 (часы, десятки)</text>
+<text x="1182" y="628" text-anchor="start" class="txt-sm">Вторые выводы пар сеток (18, 19, 20, 21, 22)</text>
+<text x="1182" y="650" text-anchor="start" class="txt-sm">не используются</text>
+<rect x="1170" y="730" width="490" height="200" class="comp"/>
+<text x="1178" y="724" text-anchor="start" class="desig">A1  Arduino Nano</text>
+<text x="1182" y="756" text-anchor="start" class="txt-sm">D2 → DD2 IN1;  A0, A1, A2, A3 → DD2 IN2…IN5</text>
+<text x="1182" y="778" text-anchor="start" class="txt-sm">D6…D13 → DD1 IN8…IN1</text>
+<text x="1182" y="800" text-anchor="start" class="txt-sm">D3 → SB1 (кнопка к GND, INPUT_PULLUP)</text>
+<text x="1182" y="822" text-anchor="start" class="txt-sm">A4 (SDA), A5 (SCL) → A2</text>
+<text x="1182" y="844" text-anchor="start" class="txt-sm">5V → питание A2;  VIN ← +12 В;  GND → общий провод</text>
+<text x="1182" y="866" text-anchor="start" class="txt-sm">LOW на входе ULN2803A = линия включена</text>
+<text x="1182" y="888" text-anchor="start" class="txt-sm">HIGH на входе = линия притянута к GND</text>
+<rect x="1170" y="970" width="230" height="80" class="comp"/>
+<text x="1178" y="964" text-anchor="start" class="desig">A2  Модуль RTC DS3231</text>
+<text x="1180" y="996" text-anchor="start" class="txt-sm">VCC → 5V,  GND → GND</text>
+<text x="1180" y="1014" text-anchor="start" class="txt-sm">SDA → A4,  SCL → A5</text>
+<text x="1180" y="1032" text-anchor="start" class="txt-sm">+ резервная батарея</text>
+<rect x="1430" y="970" width="230" height="80" class="comp"/>
+<text x="1438" y="964" text-anchor="start" class="desig">SB1  Кнопка</text>
+<text x="1440" y="996" text-anchor="start" class="txt-sm">Вывод 1 → D3</text>
+<text x="1440" y="1014" text-anchor="start" class="txt-sm">Вывод 2 → GND</text>
+<text x="70" y="1190" text-anchor="start" class="txt-sm">Перечень: R1–R8 (аноды) и R9–R13 (сетки) — резисторы 10 кОм, 0,25 Вт.</text>
+<text x="70" y="1208" text-anchor="start" class="txt-sm">Выводы COM (10) обеих ULN2803A подключены к шине +27 В, не к 5 В.</text>
+<text x="70" y="1226" text-anchor="start" class="txt-sm">Конденсаторы 0,1 мкФ по питанию DD1, DD2 рекомендуются, на схеме не показаны.</text>
+</svg>

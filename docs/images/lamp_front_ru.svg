@@ -1,0 +1,136 @@
+<svg viewBox="0 0 1180 960" xmlns="http://www.w3.org/2000/svg" role="img">
+<title>ИВЛ2-7/5: вид спереди и нумерация выводов</title>
+<defs><style>
+.bg { fill:#ffffff; }
+.h { font-family:Arial,Helvetica,sans-serif; font-size:22px; font-weight:700; fill:#111; }
+.l { font-family:Arial,Helvetica,sans-serif; font-size:14px; fill:#222; }
+.lb { font-family:Arial,Helvetica,sans-serif; font-size:14px; font-weight:700; fill:#111; }
+.g { font-family:Arial,Helvetica,sans-serif; font-size:13px; fill:#888; }
+.gn { font-family:Arial,Helvetica,sans-serif; font-size:13px; font-weight:700; fill:#888; }
+.d { font-family:Arial,Helvetica,sans-serif; font-size:13px; fill:#444; }
+.note { font-family:Arial,Helvetica,sans-serif; font-size:13px; fill:#444; }
+.glass { fill:#eef3ee; stroke:#333; stroke-width:2; }
+.win { fill:#dfe9ec; stroke:#6a8f95; stroke-width:1.5; }
+.seg { fill:#9fe6f2; stroke:#1b7a8c; stroke-width:1.5; }
+.dot { fill:#1b7a8c; }
+.pu { fill:#2d6a2d; stroke:#134013; stroke-width:1; }
+.pf { fill:#c8c8c8; stroke:#999; stroke-width:1; }
+.dim { stroke:#444; stroke-width:1; fill:none; }
+</style></defs>
+<rect class="bg" x="0" y="0" width="1180" height="960"/>
+<text class="h" x="590.0" y="38" text-anchor="middle">ИВЛ2-7/5: вид спереди и нумерация выводов</text>
+<polygon class="glass" points="170,456.5 108,467.5 108,473.5 170,484.5"/>
+<text class="d" x="108" y="504.5" text-anchor="middle">откачной носик</text>
+<rect class="glass" x="170" y="285" width="847.0" height="371.0" rx="10"/>
+<rect class="win" x="212" y="327" width="763.0" height="287.0" rx="8"/>
+<rect class="pu" x="309.5" y="656.0" width="8" height="30"/>
+<text class="lb" x="313.5" y="704.0" text-anchor="middle">1</text>
+<text class="l" transform="translate(317.5,718.0) rotate(90)">накал</text>
+<rect class="pu" x="344.5" y="656.0" width="8" height="30"/>
+<text class="lb" x="348.5" y="704.0" text-anchor="middle">2</text>
+<text class="l" transform="translate(352.5,718.0) rotate(90)">сетка 5</text>
+<rect class="pu" x="379.5" y="656.0" width="8" height="30"/>
+<text class="lb" x="383.5" y="704.0" text-anchor="middle">3</text>
+<text class="l" transform="translate(387.5,718.0) rotate(90)">точка 1</text>
+<rect class="pu" x="414.5" y="656.0" width="8" height="30"/>
+<text class="lb" x="418.5" y="704.0" text-anchor="middle">4</text>
+<text class="l" transform="translate(422.5,718.0) rotate(90)">сегмент G</text>
+<rect class="pu" x="449.5" y="656.0" width="8" height="30"/>
+<text class="lb" x="453.5" y="704.0" text-anchor="middle">5</text>
+<text class="l" transform="translate(457.5,718.0) rotate(90)">сегмент E</text>
+<rect class="pu" x="484.5" y="656.0" width="8" height="30"/>
+<text class="lb" x="488.5" y="704.0" text-anchor="middle">6</text>
+<text class="l" transform="translate(492.5,718.0) rotate(90)">сетка 4</text>
+<rect class="pu" x="519.5" y="656.0" width="8" height="30"/>
+<text class="lb" x="523.5" y="704.0" text-anchor="middle">7</text>
+<text class="l" transform="translate(527.5,718.0) rotate(90)">сегмент C</text>
+<rect class="pu" x="554.5" y="656.0" width="8" height="30"/>
+<text class="lb" x="558.5" y="704.0" text-anchor="middle">8</text>
+<text class="l" transform="translate(562.5,718.0) rotate(90)">сетка 3</text>
+<rect class="pu" x="589.5" y="656.0" width="8" height="30"/>
+<text class="lb" x="593.5" y="704.0" text-anchor="middle">9</text>
+<text class="l" transform="translate(597.5,718.0) rotate(90)">точка 2</text>
+<rect class="pu" x="624.5" y="656.0" width="8" height="30"/>
+<text class="lb" x="628.5" y="704.0" text-anchor="middle">10</text>
+<text class="l" transform="translate(632.5,718.0) rotate(90)">сегмент D</text>
+<rect class="pu" x="659.5" y="656.0" width="8" height="30"/>
+<text class="lb" x="663.5" y="704.0" text-anchor="middle">11</text>
+<text class="l" transform="translate(667.5,718.0) rotate(90)">сетка 2</text>
+<rect class="pu" x="694.5" y="656.0" width="8" height="30"/>
+<text class="lb" x="698.5" y="704.0" text-anchor="middle">12</text>
+<text class="l" transform="translate(702.5,718.0) rotate(90)">сегмент B</text>
+<rect class="pu" x="729.5" y="656.0" width="8" height="30"/>
+<text class="lb" x="733.5" y="704.0" text-anchor="middle">13</text>
+<text class="l" transform="translate(737.5,718.0) rotate(90)">сегмент F</text>
+<rect class="pu" x="764.5" y="656.0" width="8" height="30"/>
+<text class="lb" x="768.5" y="704.0" text-anchor="middle">14</text>
+<text class="l" transform="translate(772.5,718.0) rotate(90)">сегмент A</text>
+<rect class="pu" x="799.5" y="656.0" width="8" height="30"/>
+<text class="lb" x="803.5" y="704.0" text-anchor="middle">15</text>
+<text class="l" transform="translate(807.5,718.0) rotate(90)">сетка 1</text>
+<rect class="pu" x="834.5" y="656.0" width="8" height="30"/>
+<text class="lb" x="838.5" y="704.0" text-anchor="middle">16</text>
+<text class="l" transform="translate(842.5,718.0) rotate(90)">накал</text>
+<rect class="pf" x="332.6" y="255" width="8" height="30"/>
+<text class="gn" x="336.6" y="247" text-anchor="middle">23</text>
+<text class="g" transform="translate(340.6,233) rotate(-90)">накал, пара 1</text>
+<rect class="pf" x="416.18" y="255" width="8" height="30"/>
+<text class="gn" x="420.18" y="247" text-anchor="middle">22</text>
+<text class="g" transform="translate(424.18,233) rotate(-90)">сетка 5, пара 2</text>
+<rect class="pf" x="499.76" y="255" width="8" height="30"/>
+<text class="gn" x="503.76" y="247" text-anchor="middle">21</text>
+<text class="g" transform="translate(507.76,233) rotate(-90)">сетка 4, пара 6</text>
+<rect class="pf" x="583.34" y="255" width="8" height="30"/>
+<text class="gn" x="587.34" y="247" text-anchor="middle">20</text>
+<text class="g" transform="translate(591.34,233) rotate(-90)">сетка 3, пара 8</text>
+<rect class="pf" x="666.9200000000001" y="255" width="8" height="30"/>
+<text class="gn" x="670.9200000000001" y="247" text-anchor="middle">19</text>
+<text class="g" transform="translate(674.9200000000001,233) rotate(-90)">сетка 2, пара 11</text>
+<rect class="pf" x="750.5" y="255" width="8" height="30"/>
+<text class="gn" x="754.5" y="247" text-anchor="middle">18</text>
+<text class="g" transform="translate(758.5,233) rotate(-90)">сетка 1, пара 15</text>
+<rect class="pf" x="834.0799999999999" y="255" width="8" height="30"/>
+<text class="gn" x="838.0799999999999" y="247" text-anchor="middle">17</text>
+<text class="g" transform="translate(842.0799999999999,233) rotate(-90)">накал, пара 16</text>
+<polygon class="seg" points="336.9,408.0 344.4,400.5 387.6,400.5 395.1,408.0 387.6,415.5 344.4,415.5"/>
+<polygon class="seg" points="336.9,533.0 344.4,525.5 387.6,525.5 395.1,533.0 387.6,540.5 344.4,540.5"/>
+<polygon class="seg" points="336.9,470.5 344.4,463.0 387.6,463.0 395.1,470.5 387.6,478.0 344.4,478.0"/>
+<polygon class="seg" points="332.9,412.0 340.4,419.5 340.4,459.0 332.9,466.5 325.4,459.0 325.4,419.5"/>
+<polygon class="seg" points="399.1,412.0 406.6,419.5 406.6,459.0 399.1,466.5 391.6,459.0 391.6,419.5"/>
+<polygon class="seg" points="332.9,474.5 340.4,482.0 340.4,521.5 332.9,529.0 325.4,521.5 325.4,482.0"/>
+<polygon class="seg" points="399.1,474.5 406.6,482.0 406.6,521.5 399.1,529.0 391.6,521.5 391.6,482.0"/>
+<text class="lb" x="366" y="568.5" text-anchor="middle">разряд 5</text>
+<polygon class="seg" points="462.9,408.0 470.4,400.5 513.6,400.5 521.1,408.0 513.6,415.5 470.4,415.5"/>
+<polygon class="seg" points="462.9,533.0 470.4,525.5 513.6,525.5 521.1,533.0 513.6,540.5 470.4,540.5"/>
+<polygon class="seg" points="462.9,470.5 470.4,463.0 513.6,463.0 521.1,470.5 513.6,478.0 470.4,478.0"/>
+<polygon class="seg" points="458.9,412.0 466.4,419.5 466.4,459.0 458.9,466.5 451.4,459.0 451.4,419.5"/>
+<polygon class="seg" points="525.1,412.0 532.6,419.5 532.6,459.0 525.1,466.5 517.6,459.0 517.6,419.5"/>
+<polygon class="seg" points="458.9,474.5 466.4,482.0 466.4,521.5 458.9,529.0 451.4,521.5 451.4,482.0"/>
+<polygon class="seg" points="525.1,474.5 532.6,482.0 532.6,521.5 525.1,529.0 517.6,521.5 517.6,482.0"/>
+<text class="lb" x="492" y="568.5" text-anchor="middle">разряд 4</text>
+<circle class="dot" cx="576" cy="446.5" r="7"/>
+<circle class="dot" cx="576" cy="494.5" r="7"/>
+<text class="d" x="576" y="598.5" text-anchor="middle">двоеточие, выводы 3 и 9</text>
+<polygon class="seg" points="630.9,408.0 638.4,400.5 681.6,400.5 689.1,408.0 681.6,415.5 638.4,415.5"/>
+<polygon class="seg" points="630.9,533.0 638.4,525.5 681.6,525.5 689.1,533.0 681.6,540.5 638.4,540.5"/>
+<polygon class="seg" points="630.9,470.5 638.4,463.0 681.6,463.0 689.1,470.5 681.6,478.0 638.4,478.0"/>
+<polygon class="seg" points="626.9,412.0 634.4,419.5 634.4,459.0 626.9,466.5 619.4,459.0 619.4,419.5"/>
+<polygon class="seg" points="693.1,412.0 700.6,419.5 700.6,459.0 693.1,466.5 685.6,459.0 685.6,419.5"/>
+<polygon class="seg" points="626.9,474.5 634.4,482.0 634.4,521.5 626.9,529.0 619.4,521.5 619.4,482.0"/>
+<polygon class="seg" points="693.1,474.5 700.6,482.0 700.6,521.5 693.1,529.0 685.6,521.5 685.6,482.0"/>
+<text class="lb" x="660" y="568.5" text-anchor="middle">разряд 2</text>
+<polygon class="seg" points="756.9,408.0 764.4,400.5 807.6,400.5 815.1,408.0 807.6,415.5 764.4,415.5"/>
+<polygon class="seg" points="756.9,533.0 764.4,525.5 807.6,525.5 815.1,533.0 807.6,540.5 764.4,540.5"/>
+<polygon class="seg" points="756.9,470.5 764.4,463.0 807.6,463.0 815.1,470.5 807.6,478.0 764.4,478.0"/>
+<polygon class="seg" points="752.9,412.0 760.4,419.5 760.4,459.0 752.9,466.5 745.4,459.0 745.4,419.5"/>
+<polygon class="seg" points="819.1,412.0 826.6,419.5 826.6,459.0 819.1,466.5 811.6,459.0 811.6,419.5"/>
+<polygon class="seg" points="752.9,474.5 760.4,482.0 760.4,521.5 752.9,529.0 745.4,521.5 745.4,482.0"/>
+<polygon class="seg" points="819.1,474.5 826.6,482.0 826.6,521.5 819.1,529.0 811.6,521.5 811.6,482.0"/>
+<text class="lb" x="786" y="568.5" text-anchor="middle">разряд 1</text>
+<text class="d" x="593.5" y="646.0" text-anchor="middle">60,5 мм x 26,5 мм</text>
+<rect class="pu" x="60" y="839.0" width="14" height="14"/><text class="l" x="82" y="851.0">используется</text>
+<rect class="pf" x="260" y="839.0" width="14" height="14"/><text class="l" x="282" y="851.0">второй вывод пары, не используется</text>
+<text class="note" x="60" y="885.0">Вид спереди. Нижний ряд: выводы 1–16 слева направо, шаг 2,5 мм. Верхний ряд: выводы 23–17 слева направо.</text>
+<text class="note" x="60" y="907.0">Нумерация идёт против часовой стрелки. Все 16 выводов нижнего ряда используются, верхний ряд свободен.</text>
+<text class="note" x="60" y="929.0">Размеры стекла 60,5 x 26,5 мм взяты из паспорта. Положение разрядов и шаг верхнего ряда приблизительные.</text>
+</svg>

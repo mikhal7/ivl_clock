@@ -1,0 +1,6 @@
+* text=auto
+*.lay6 binary
+*.png binary
+*.webp binary
+*.pdf binary
+*.svg text
